@@ -1,0 +1,1 @@
+const SB_URL='https://locacvhapithbqszdgzc.supabase.co',SB_KEY='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImxvY2FjdmhhcGl0aGJxc3pkZ3pjIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTA2OTEzMzEsImV4cCI6MjEwNjI2NzMzMX0.djPmALF55d1fr9jN7zkcnrcgSaI_kGlpVbM5hiVZ05g',TG_BOT='FlebeeBot';
